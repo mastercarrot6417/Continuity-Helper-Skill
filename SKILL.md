@@ -1,9 +1,9 @@
 ---
-name: project-continuity-helper
+name: Continuity-Helper-Skill
 description: Continue work on any software, school, client, or documentation project from prior context, uploaded files, handoff markdown, source-code zips, screenshots, deployment errors, or partially completed work. Use when the user asks Codex to understand what they are currently doing, compress context into a reusable markdown file, resume a project in a new chat, debug a codebase after upload, prepare GitHub/README/deployment notes, or create a project handoff that another chat can follow.
 ---
 
-# Project Continuity Helper
+# Continuity-Helper-Skill
 
 ## Purpose
 
@@ -92,4 +92,3 @@ Dashboard location:
 Exact value/pattern:
 Redeploy/retest step:
 ```
-

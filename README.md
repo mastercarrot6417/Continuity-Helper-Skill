@@ -1,6 +1,6 @@
-# Project Continuity Helper Skill
+# Continuity-Helper-Skill
 
-`project-continuity-helper` is a reusable Codex skill for continuing any project from previous context, uploaded files, handoff notes, screenshots, source-code zip files, deployment errors, or partially completed work.
+`Continuity-Helper-Skill` is a reusable Codex skill for continuing any project from previous context, uploaded files, handoff notes, screenshots, source-code zip files, deployment errors, or partially completed work.
 
 It is designed for situations where a project has many moving parts and the next chat needs to quickly understand what is happening without reading the entire old conversation.
 
@@ -31,7 +31,7 @@ Use this skill when you want Codex to help with:
 ## Skill Folder Structure
 
 ```text
-project-continuity-helper/
+Continuity-Helper-Skill/
 ├── SKILL.md
 ├── agents/
 │   └── openai.yaml
@@ -64,19 +64,19 @@ The skill guides Codex to:
 ## Example Prompts
 
 ```text
-Use $project-continuity-helper to read this project zip and explain what I am currently doing.
+Use $Continuity-Helper-Skill to read this project zip and explain what I am currently doing.
 ```
 
 ```text
-Use $project-continuity-helper to create a markdown handoff file so I can continue in another chat.
+Use $Continuity-Helper-Skill to create a markdown handoff file so I can continue in another chat.
 ```
 
 ```text
-Use $project-continuity-helper to debug this deployment error and tell me which files or settings to check.
+Use $Continuity-Helper-Skill to debug this deployment error and tell me which files or settings to check.
 ```
 
 ```text
-Use $project-continuity-helper to prepare a GitHub README for this project.
+Use $Continuity-Helper-Skill to prepare a GitHub README for this project.
 ```
 
 ## Handoff Markdown Support
@@ -131,13 +131,12 @@ For best results, provide at least one of these:
 - Folder/file structure
 - Current goal and what is not working
 
-Then ask Codex to use `project-continuity-helper` to continue from there.
+Then ask Codex to use `Continuity-Helper-Skill` to continue from there.
 
 ## Status
 
 This skill has been validated and packaged as:
 
 ```text
-project-continuity-helper-skill.zip
+Continuity-Helper-Skill.zip
 ```
-
