@@ -1,0 +1,4 @@
+interface:
+  display_name: "Project Continuity Helper"
+  short_description: "Continue any project from handoff context"
+  default_prompt: "Use $project-continuity-helper to understand this project, read the handoff notes, and help me continue from where I stopped."
